@@ -1,0 +1,63 @@
+#delete_button {
+    left: 400px;
+    background-color: gray;
+    border-width: 3px;
+    border-radius: 10px;
+    border-color: black;
+}
+
+#line {
+    width: 15em;
+    height: 1px;
+    background-color: gray;
+    border-radius: 5px;
+}
+
+#header {
+    font-size: 100%;
+    font-weight: bold;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#taskInput {
+    background-color: beige;
+    text-align: center;
+}
+
+
+.tasksContainer {
+    background-color: rgb(196, 197, 198);
+    border-radius: 5px;
+    width: 21em;
+    margin-top: 10px;
+
+
+}
+
+.supTasksContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 20em;
+}
+
+.supTasksContainer li {
+    text-align: left;
+}
+
+.supTasksContainer button {
+    text-align: right;
+}
+
+
+
+.addTask {
+    display: inline;
+}
+
+.addTask input {
+    margin-right: 10px;
+    text-align: left;
+
+}
